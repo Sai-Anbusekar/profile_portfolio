@@ -1,0 +1,5 @@
+# Dependencies
+node_modules/
+
+# Keep dist folder for analytics
+# dist/
