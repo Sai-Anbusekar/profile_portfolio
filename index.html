@@ -135,6 +135,15 @@ footer a:hover{color:var(--b)}
 </style>
 </head>
 <body>
+<!-- Vercel Web Analytics -->
+<script type="importmap">
+{
+  "imports": {
+    "@vercel/analytics": "./dist/analytics/index.mjs"
+  }
+}
+</script>
+<script type="module" src="./analytics.js"></script>
 <canvas id="bg"></canvas>
 
 <nav class="glass">

@@ -1,0 +1,24 @@
+{
+  "name": "profile_portfolio",
+  "version": "1.0.0",
+  "description": "AI-Augmented Engineering Specialist Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "build": "mkdir -p dist && cp -r node_modules/@vercel/analytics/dist dist/analytics",
+    "postinstall": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sai-Anbusekar/profile_portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Sai-Anbusekar/profile_portfolio/issues"
+  },
+  "homepage": "https://github.com/Sai-Anbusekar/profile_portfolio#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
